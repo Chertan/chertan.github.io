@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>inkcross</title>
+<meta name="description" content="inkcross: a nonogram (picture logic puzzle) game for Android, made for e-ink tablets.">
+<style>
+  :root { --ink: #000; --paper: #fff; --graphite: #4d4d4d; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  header { display: flex; align-items: center; gap: 0.9rem; padding-bottom: 0.9rem; border-bottom: 4px double var(--ink); }
+  header h1 { margin: 0; font-size: 2.2rem; letter-spacing: 0.01em; }
+  header p { margin: 0; color: var(--graphite); font-family: system-ui, sans-serif; font-size: 0.95rem; }
+  h2 { font-size: 1.3rem; margin: 2rem 0 0.5rem; }
+  ul { padding-left: 1.2rem; }
+  li { margin: 0.25rem 0; }
+  img { display: block; max-width: 100%; height: auto; border: 2px solid var(--ink); margin: 1.2rem 0 0.4rem; }
+  .caption { color: var(--graphite); font: 0.85rem system-ui, sans-serif; margin: 0; }
+  a { color: var(--ink); }
+  footer { margin-top: 2.5rem; padding-top: 0.8rem; border-top: 2px solid var(--ink); font: 0.95rem system-ui, sans-serif; display: flex; gap: 1.2rem; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg width="44" height="44" viewBox="0 0 50 50" aria-hidden="true">
+      <rect x="1.5" y="1.5" width="47" height="47" fill="none" stroke="#000" stroke-width="3"/>
+      <g fill="#000">
+        <rect x="3" y="3" width="9" height="9"/><rect x="38" y="3" width="9" height="9"/>
+        <rect x="12" y="12" width="9" height="9"/><rect x="29" y="12" width="9" height="9"/>
+        <rect x="20.5" y="20.5" width="9" height="9"/>
+        <rect x="12" y="29" width="9" height="9"/><rect x="29" y="29" width="9" height="9"/>
+        <rect x="3" y="38" width="9" height="9"/><rect x="38" y="38" width="9" height="9"/>
+      </g>
+    </svg>
+    <div>
+      <h1>inkcross</h1>
+      <p>A nonogram game for Android, made for e-ink tablets.</p>
+    </div>
+  </header>
+
+  <p>inkcross is a picture logic puzzle game, also called nonograms or griddlers. The numbers
+  beside each row and above each column tell you how many squares in that line are filled. Work
+  them out line by line, and a picture appears.</p>
+
+  <p>It's built for the Boox Go 10.3 e-ink tablet and its pen, and it also runs on Android phones.
+  It's a free personal project, with no ads and no in-app purchases.</p>
+
+  <h2>What's in it</h2>
+  <ul>
+    <li>779 original puzzles in 53 chapters, from 5×5 up to 50×50 puzzles solved in four quarters.
+      Every one has a unique solution you can reach without guessing, and reveals a drawing when
+      it's solved.</li>
+    <li>Puzzle variants: Negative, Mystery, Pure, Twin rows and Mosaic.</li>
+    <li>A daily puzzle made on the device, and medals for solving within par time.</li>
+    <li>Two-handed play: your thumb chooses fill or cross on a small pad while the pen marks the
+      squares.</li>
+    <li>Built for e-ink: no animations, a fast refresh while drawing, and four print-like themes.</li>
+  </ul>
+
+  <img src="campaign.png" width="1100" height="1356" alt="Sixteen finished pictures from the campaign, from a picnic basket to a circus big top">
+  <p class="caption">Chapter finales from each volume, as they appear once solved.</p>
+
+  <h2>Sync between devices</h2>
+  <p>inkcross works offline and keeps your progress on the device. If you choose, it can keep
+  your progress the same on several devices through your own Google Drive. It stores one small
+  file per device in a hidden app folder that only inkcross can see. It can't see any of your
+  other files, and nothing goes to the developer. Sync is off until you turn it on. The
+  <a href="privacy.html">privacy policy</a> explains exactly what's stored.</p>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="terms.html">Terms of use</a>
+  </footer>
+</main>
+</body>
+</html>
