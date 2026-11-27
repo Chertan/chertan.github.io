@@ -26,7 +26,7 @@
     <a href="./">inkcross</a>
     <h1>Privacy policy</h1>
   </header>
-  <p class="updated">Last updated 26 November 2026.</p>
+  <p class="updated">Last updated 27 November 2026.</p>
 
   <p>inkcross is a nonogram puzzle game for Android. It's a free personal project, not a
   service. This page explains what data the app keeps, where it keeps it, and how it uses
@@ -56,10 +56,12 @@
   are never synced.</p>
 
   <h2>Google Drive sync (optional)</h2>
-  <p>Sync is off until you turn it on in Settings → Progress. When you do, Android shows
-  Google's sign-in screen and asks you to let inkcross use its own app-data folder in your
-  Google Drive. That's the <code>drive.appdata</code> permission, and it's the only Google
-  permission inkcross asks for.</p>
+  <p>Sync is off until you turn it on in Settings → Progress. When you do, Google's sign-in
+  screen asks you to let inkcross use its own app-data folder in your Google Drive. That's the
+  <code>drive.appdata</code> permission, and it's the only Google permission inkcross asks
+  for. On most devices Android shows this screen itself. On devices where Google Play services
+  can't sign apps in, such as some e-ink tablets, Google's sign-in page opens in the browser
+  instead.</p>
   <ul>
     <li><strong>How it accesses your data:</strong> inkcross can only read and write files it
       created itself. It keeps them in a hidden folder of your Drive that only inkcross can
@@ -70,6 +72,9 @@
       merges them with its own progress. That's what keeps your progress the same everywhere.
       The app also reads the email address of the Google account you chose, to show which
       account is syncing. It keeps that on the device.</li>
+    <li><strong>Staying signed in:</strong> after a browser sign-in, the app keeps the sign-in
+      token Google gives it in its private storage on the device. It uses it only to reach the
+      app-data folder. Turning sync off deletes it.</li>
     <li><strong>Sharing:</strong> the data travels only between your devices and Google. It isn't
       sent to the developer or anyone else, and it isn't sold, shared or used for advertising.</li>
   </ul>
